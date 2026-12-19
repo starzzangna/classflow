@@ -1,0 +1,11 @@
+node_modules
+dist
+.local
+.env*
+test-results
+playwright-report
+*.log
+
+.sites-runtime/
+.openai/
+*.db*
